@@ -1,0 +1,501 @@
+ClientID,ClientIndustry,ServicePackage,ContractValue_NPR,ContractStartDate,SupportTickets_First3Months,ClientRating_OutOf_5,ChurnStatus
+1,News & Media,Full Digital Marketing,367482.0,"Oct 15, 2023",3,,0
+2,Healthcare,Full Digital Marketing,263689.0,01-09-2023,1,4.0,0
+3,Hospitality,Full Digital Marketing,165744.0,19-01-2023,5,5.0,1
+4,News & Media,E-commerce Pro,161514.0,"May 09, 2023",4,1.0,0
+5,E-commerce,E-commerce Pro,157777.0,21-04-2023,2,4.0,0
+6,NGOs & Nonprofits,Full Digital Marketing,140052.0,20-11-2023,3,,0
+7,News & Media,Basic Web Design,270157.0,03-12-2023,1,3.0,0
+8,Hospitality,Full Digital Marketing,385464.0,27-10-2023,2,,0
+9,E-commerce,E-commerce Pro,258782.0,12-07-2023,7,4.0,0
+10,Healthcare,Basic Web Design,117865.0,"Jun 29, 2023",5,5.0,0
+11,Travel & Tourism,Basic Web Design,243208.0,04/24/2023,6,5.0,0
+12,Transportation,Full Digital Marketing,245599.0,10-10-2023,3,,0
+13,Education,Basic Web Design,541466.0,"Feb 01, 2023",4,3.0,0
+14,Hospitality,Basic Web Design,156129.0,09-04-2023,0,3.0,0
+15,Healthcare,Basic Web Design,226772.0,19-02-2023,5,,0
+16,Restaurants & Food Delivery,Basic Web Design,,30-06-2023,5,,0
+17,Real Estate,Basic Web Design,304349.0,20-04-2023,5,5.0,0
+18,E-commerce,Full Digital Marketing,316664.0,14-03-2023,5,1.0,0
+19,Hospitality,Basic Web Design,270639.0,18-05-2023,0,3.0,1
+20,Education,Full Digital Marketing,291827.0,11-11-2023,3,4.0,0
+21,News & Media,Full Digital Marketing,341328.0,"Jul 23, 2023",3,,0
+22,Travel & Tourism,Basic Web Design,195852.0,28-10-2023,2,,0
+23,NGOs & Nonprofits,Basic Web Design,,30-11-2023,3,5.0,0
+24,Transportation,E-commerce Pro,160795.0,26-11-2023,3,3.0,0
+25,News & Media,Basic Web Design,291666.0,"May 09, 2023",7,2.0,0
+26,Restaurants & Food Delivery,Basic Web Design,276785.0,17-11-2023,5,1.0,0
+27,Healthcare,Full Digital Marketing,209553.0,"Nov 28, 2023",2,5.0,1
+28,E-commerce,Full Digital Marketing,257944.0,17-12-2023,4,3.0,0
+29,Restaurants & Food Delivery,Full Digital Marketing,209096.0,09-05-2023,3,3.0,0
+30,Education,Basic Web Design,178678.0,03/25/2023,3,2.0,0
+31,News & Media,E-commerce Pro,229733.0,02-08-2023,3,3.0,0
+32,NGOs & Nonprofits,Full Digital Marketing,176670.0,07-12-2023,2,5.0,0
+33,Travel & Tourism,Basic Web Design,291098.0,25-11-2023,3,3.0,0
+34,Travel & Tourism,E-commerce Pro,173843.0,07/28/2023,2,5.0,0
+35,Healthcare,Basic Web Design,333577.0,"Feb 24, 2023",4,3.0,0
+36,Restaurants & Food Delivery,Basic Web Design,171943.0,"Jun 04, 2023",0,3.0,1
+37,E-commerce,E-commerce Pro,213253.0,09/18/2023,2,4.0,0
+38,Healthcare,Basic Web Design,208945.0,24-07-2023,2,3.0,0
+39,Restaurants & Food Delivery,Basic Web Design,413428.0,05/07/2023,0,3.0,1
+40,Education,Full Digital Marketing,291863.0,06-05-2023,3,,0
+41,Healthcare,Full Digital Marketing,241429.0,"Jan 22, 2023",4,3.0,0
+42,Hospitality,E-commerce Pro,309585.0,16-04-2023,3,3.0,0
+43,News & Media,Full Digital Marketing,124358.0,02-09-2023,0,5.0,0
+44,Travel & Tourism,Full Digital Marketing,256104.0,03/30/2023,3,3.0,1
+45,Hospitality,Basic Web Design,523120.0,29-12-2023,4,3.0,0
+46,Hospitality,E-commerce Pro,272327.0,01/31/2023,3,1.0,1
+47,Travel & Tourism,Basic Web Design,266254.0,03-08-2023,4,3.0,0
+48,Travel & Tourism,Basic Web Design,314985.0,"Jul 01, 2023",7,3.0,0
+49,Education,Full Digital Marketing,355720.0,11/01/2023,3,4.0,0
+50,E-commerce,E-commerce Pro,129227.0,21-11-2023,4,,0
+51,Restaurants & Food Delivery,E-commerce Pro,144296.0,07/18/2023,4,,0
+52,E-commerce,Basic Web Design,279858.0,"Aug 19, 2023",0,3.0,1
+53,Hospitality,Basic Web Design,202446.0,"Sep 13, 2023",5,3.0,1
+54,Education,Full Digital Marketing,411534.0,10-07-2023,6,3.0,0
+55,News & Media,Basic Web Design,232844.0,"Mar 09, 2023",5,4.0,0
+56,Hospitality,Basic Web Design,132105.0,"Jun 06, 2023",0,,1
+57,Healthcare,Basic Web Design,166814.0,30-03-2023,4,3.0,0
+58,Real Estate,E-commerce Pro,99315.0,19-06-2023,3,4.0,0
+59,E-commerce,E-commerce Pro,239544.0,13-08-2023,1,3.0,0
+60,E-commerce,E-commerce Pro,243410.0,03/18/2023,4,3.0,0
+61,Education,Basic Web Design,224106.0,02-04-2023,0,5.0,1
+62,Healthcare,Basic Web Design,379286.0,"Oct 28, 2023",6,,0
+63,Real Estate,Full Digital Marketing,395505.0,05/18/2023,2,,0
+64,News & Media,E-commerce Pro,,14-03-2023,4,3.0,0
+65,Education,E-commerce Pro,123167.0,18-09-2023,3,2.0,0
+66,Real Estate,E-commerce Pro,322702.0,"Sep 19, 2023",6,3.0,0
+67,Real Estate,Full Digital Marketing,315784.0,29-10-2023,3,4.0,0
+68,Travel & Tourism,Basic Web Design,,"Oct 05, 2023",8,2.0,0
+69,E-comm,Basic Web Design,366574.0,"Dec 29, 2023",0,4.0,1
+70,Healthcare,E-commerce Pro,172948.0,"Jul 29, 2023",7,5.0,0
+71,Restaurants & Food Delivery,Basic Web Design,525183.0,15-04-2023,7,4.0,0
+72,Healthcare,Full Digital Marketing,185839.0,"Nov 11, 2023",3,4.0,0
+73,Hospitality,E-commerce Pro,337954.0,"Apr 07, 2023",7,4.0,0
+74,Restaurants & Food Delivery,Full Digital Marketing,144043.0,17-04-2023,3,5.0,0
+75,E-commerce,Full Digital Marketing,187746.0,"Oct 30, 2023",1,3.0,0
+76,Travel & Tourism,E-commerce Pro,442045.0,11/18/2023,4,,0
+77,Travel & Tourism,Full Digital Marketing,237310.0,"May 04, 2023",0,3.0,1
+78,Education,E-commerce Pro,348854.0,24-09-2023,3,3.0,0
+79,Real Estate,Full Digital Marketing,282482.0,03-12-2023,3,,0
+80,Hospitality,Basic Web Design,250622.0,19-10-2023,5,4.0,0
+81,Education,E-commerce Pro,419066.0,02-01-2023,0,1.0,1
+82,Healthcare,E-commerce Pro,239332.0,31-08-2023,8,5.0,0
+83,Hospitality,Basic Web Design,139411.0,03/04/2023,5,3.0,0
+84,Restaurants & Food Delivery,Basic Web Design,196281.0,05-11-2023,2,1.0,0
+85,E-commerce,Full Digital Marketing,315323.0,01/25/2023,0,2.0,0
+86,E-commerce,E-commerce Pro,298601.0,29-12-2023,5,3.0,1
+87,News & Media,Basic Web Design,150237.0,06-03-2023,3,3.0,0
+88,Healthcare,Basic Web Design,201777.0,03-06-2023,2,1.0,0
+89,Restaurants & Food Delivery,Basic Web Design,212105.0,27-03-2023,4,3.0,0
+90,Real Estate,Basic Web Design,,"Oct 25, 2023",3,3.0,0
+91,Restaurants & Food Delivery,Full Digital Marketing,160631.0,05/24/2023,4,3.0,1
+92,News & Media,E-commerce Pro,208670.0,09/29/2023,3,3.0,0
+93,Healthcare,Basic Web Design,201476.0,25-01-2023,3,3.0,1
+94,Travel & Tourism,E-commerce Pro,340603.0,"Jun 15, 2023",4,3.0,0
+95,Travel & Tourism,Basic Web Design,345114.0,29-11-2023,0,2.0,0
+96,Education,Basic Web Design,247064.0,12/05/2023,0,1.0,1
+97,Travel & Tourism,Full Digital Marketing,226664.0,"Mar 18, 2023",2,3.0,0
+98,E-commerce,E-commerce Pro,273050.0,24-05-2023,3,4.0,0
+99,E-commerce,Full Digital Marketing,195367.0,30-05-2023,4,5.0,0
+100,NGOs & Nonprofits,E-commerce Pro,174041.0,26-07-2023,7,5.0,0
+101,Transportation,E-commerce Pro,187093.0,16-07-2023,0,3.0,1
+102,News & Media,Full Digital Marketing,,02/08/2023,4,3.0,0
+103,Restaurants & Food Delivery,Full Digital Marketing,173030.0,"Oct 06, 2023",4,3.0,0
+104,NGOs & Nonprofits,Full Digital Marketing,275174.0,03/24/2023,1,4.0,0
+105,News & Media,Full Digital Marketing,335654.0,25-04-2023,0,4.0,1
+106,News & Media,Full Digital Marketing,149187.0,"Nov 03, 2023",9,4.0,0
+107,Healthcare,Full Digital Marketing,262297.0,09-09-2023,4,5.0,0
+108,Restaurants & Food Delivery,Basic Web Design,240737.0,"May 25, 2023",5,3.0,0
+109,E-commerce,Full Digital Marketing,293011.0,30-11-2023,3,4.0,0
+110,Transportation,E-commerce Pro,258825.0,24-05-2023,4,4.0,0
+111,Healthcare,E-commerce Pro,156323.0,"Jul 26, 2023",4,3.0,0
+112,Restaurants & Food Delivery,E-commerce Pro,167142.0,31-03-2023,2,,0
+113,Travel & Tourism,Full Digital Marketing,262691.0,08-03-2023,5,,1
+114,Real Estate,Full Digital Marketing,372693.0,"Jun 29, 2023",6,5.0,0
+115,Restaurants & Food Delivery,Basic Web Design,119787.0,25-07-2023,3,4.0,0
+116,Hospitality,Full Digital Marketing,293444.0,10/22/2023,7,2.0,0
+117,News & Media,Full Digital Marketing,394275.0,"May 23, 2023",8,4.0,0
+118,News & Media,Basic Web Design,246441.0,11/23/2023,2,1.0,0
+119,Healthcare,Basic Web Design,315214.0,"Aug 10, 2023",2,4.0,0
+120,Education,Basic Web Design,203285.0,"Jan 26, 2023",6,4.0,0
+121,Real Estate,Full Digital Marketing,249361.0,"Sep 27, 2023",3,,1
+122,Education,E-commerce Pro,147431.0,07/29/2023,1,,0
+123,E-commerce,Full Digital Marketing,114453.0,"May 23, 2023",1,2.0,0
+124,Healthcare,E-commerce Pro,361640.0,20-06-2023,4,3.0,0
+125,E-commerce,Full Digital Marketing,184184.0,21-04-2023,7,,0
+126,Real Estate,Basic Web Design,221683.0,"Aug 13, 2023",3,1.0,0
+127,Travel & Tourism,Full Digital Marketing,160040.0,26-07-2023,2,3.0,0
+128,Restaurants & Food Delivery,Basic Web Design,158728.0,13-06-2023,7,3.0,0
+129,E-commerce,E-commerce Pro,244652.0,15-04-2023,5,3.0,0
+130,Real Estate,Full Digital Marketing,201407.0,"May 26, 2023",3,3.0,0
+131,Restaurants & Food Delivery,Full Digital Marketing,296774.0,01-07-2023,3,4.0,0
+132,Transportation,Full Digital Marketing,,"Jun 22, 2023",4,3.0,0
+133,Real Estate,Basic Web Design,290900.0,"Apr 23, 2023",4,5.0,0
+134,Travel & Tourism,Basic Web Design,282645.0,08/01/2023,0,,1
+135,Education,Basic Web Design,451647.0,24-03-2023,5,,0
+136,E-commerce,Basic Web Design,178935.0,"Jul 02, 2023",5,3.0,1
+137,NGOs & Nonprofits,E-commerce Pro,255049.0,"Feb 14, 2023",4,3.0,0
+138,Healthcare,Full Digital Marketing,,22-06-2023,6,3.0,1
+139,Hospitality,Full Digital Marketing,404750.0,"Oct 14, 2023",5,,0
+140,E-commerce,Full Digital Marketing,158074.0,26-10-2023,4,2.0,0
+141,Healthcare,Full Digital Marketing,233074.0,09/11/2023,3,3.0,0
+142,Real Estate,Full Digital Marketing,418227.0,30-09-2023,3,3.0,0
+143,Transportation,Basic Web Design,310601.0,01/25/2023,1,3.0,0
+144,Real Estate,Basic Web Design,278390.0,"May 05, 2023",3,,0
+145,Healthcare,E-commerce Pro,240927.0,27-08-2023,0,3.0,1
+146,Restaurants & Food Delivery,Full Digital Marketing,227318.0,"Oct 20, 2023",2,,0
+147,Travel & Tourism,Basic Web Design,287596.0,01-08-2023,2,4.0,0
+148,Real Estate,E-commerce Pro,238019.0,"Nov 08, 2023",5,5.0,0
+149,Healthcare,E-commerce Pro,256154.0,"Apr 10, 2023",4,4.0,1
+150,E-commerce,Basic Web Design,267252.0,26-02-2023,2,2.0,0
+151,Hospitality,Basic Web Design,205071.0,01-02-2023,4,,0
+152,Transportation,Full Digital Marketing,,"Aug 01, 2023",4,2.0,1
+153,Restaurante,E-commerce Pro,721020.0,31-08-2023,1,,0
+154,Real Estate,Basic Web Design,139594.0,04/15/2023,7,3.0,0
+155,E-commerce,Full Digital Marketing,291222.0,"Oct 14, 2023",2,3.0,0
+156,Education,Basic Web Design,199261.0,"Sep 27, 2023",4,5.0,0
+157,Travel,Full Digital Marketing,318229.0,12-05-2023,3,2.0,0
+158,Education,Basic Web Design,264271.0,"Mar 29, 2023",4,3.0,0
+159,News & Media,E-commerce Pro,339451.0,09/28/2023,4,,0
+160,News & Media,Basic Web Design,392332.0,03-09-2023,4,1.0,0
+161,E-comm,Basic Web Design,278113.0,04-03-2023,6,3.0,0
+162,Transportation,Full Digital Marketing,386410.0,04-04-2023,4,4.0,0
+163,Restaurants & Food Delivery,Basic Web Design,114455.0,27-06-2023,6,2.0,1
+164,E-commerce,Basic Web Design,,"Jul 06, 2023",3,,0
+165,Real Estate,Basic Web Design,296472.0,02-03-2023,0,3.0,0
+166,Travel & Tourism,Full Digital Marketing,379148.0,"Dec 13, 2023",4,4.0,0
+167,Hospitality,Full Digital Marketing,169648.0,22-05-2023,3,2.0,0
+168,Hospitality,Full Digital Marketing,194399.0,20-05-2023,6,5.0,0
+169,Travel & Tourism,Basic Web Design,273625.0,23-01-2023,0,,1
+170,NGOs & Nonprofits,Basic Web Design,258454.0,11/16/2023,4,3.0,0
+171,Travel & Tourism,Basic Web Design,287078.0,"Mar 27, 2023",2,3.0,0
+172,Real Estate,E-commerce Pro,380034.0,27-12-2023,7,3.0,0
+173,Restaurants & Food Delivery,Full Digital Marketing,140170.0,"Jul 01, 2023",0,4.0,1
+174,Transportation,Full Digital Marketing,365592.0,16-11-2023,0,3.0,1
+175,Restaurants & Food Delivery,E-commerce Pro,260755.0,07-03-2023,4,2.0,0
+176,E-commerce,Basic Web Design,242102.0,02-03-2023,1,2.0,0
+177,Healthcare,Full Digital Marketing,155367.0,10/20/2023,1,5.0,0
+178,NGOs & Nonprofits,E-commerce Pro,310055.0,"Oct 27, 2023",4,3.0,1
+179,Transportation,Basic Web Design,111692.0,"Jul 18, 2023",5,4.0,0
+180,News & Media,Basic Web Design,326236.0,12-01-2023,2,,0
+181,Transportation,Basic Web Design,154230.0,11-12-2023,6,5.0,0
+182,Transportation,Basic Web Design,264910.0,"May 24, 2023",4,2.0,1
+183,Real Estate,Basic Web Design,249379.0,08-12-2023,5,2.0,0
+184,Travel & Tourism,E-commerce Pro,391513.0,11/14/2023,5,5.0,0
+185,News & Media,E-commerce Pro,244240.0,"Nov 07, 2023",4,5.0,0
+186,Education,Basic Web Design,,09-09-2023,2,3.0,0
+187,Travel & Tourism,E-commerce Pro,217755.0,"Sep 03, 2023",3,3.0,0
+188,E-commerce,Full Digital Marketing,405934.0,07/14/2023,9,3.0,0
+189,News & Media,Full Digital Marketing,313684.0,10-01-2023,4,,0
+190,Restaurants & Food Delivery,E-commerce Pro,227173.0,"May 22, 2023",4,3.0,0
+191,Transportation,Basic Web Design,239350.0,09/24/2023,7,5.0,0
+192,Restaurants & Food Delivery,Full Digital Marketing,150230.0,24-10-2023,3,3.0,0
+193,E-commerce,Basic Web Design,297867.0,07/24/2023,6,4.0,0
+194,Hospitality,Basic Web Design,140435.0,16-09-2023,2,,0
+195,Restaurants & Food Delivery,Full Digital Marketing,338258.0,"Jan 08, 2023",4,,0
+196,Restaurants & Food Delivery,E-commerce Pro,271972.0,"Jun 20, 2023",5,4.0,1
+197,Education,Full Digital Marketing,599511.0,"Jul 05, 2023",4,3.0,0
+198,Transportation,E-commerce Pro,176909.0,22-11-2023,3,4.0,0
+199,Restaurants & Food Delivery,E-commerce Pro,250824.0,"Apr 24, 2023",3,2.0,0
+200,Travel & Tourism,Basic Web Design,487886.0,25-03-2023,3,5.0,0
+201,News & Media,Basic Web Design,394519.0,09-05-2023,2,4.0,0
+202,NGOs & Nonprofits,Basic Web Design,,04-03-2023,1,,0
+203,Real Estate,Basic Web Design,281201.0,"Jul 23, 2023",2,2.0,0
+204,Restaurants & Food Delivery,Full Digital Marketing,260182.0,23-08-2023,5,3.0,1
+205,E-comm,Basic Web Design,286967.0,20-10-2023,4,3.0,0
+206,Restaurante,E-commerce Pro,203597.0,12/21/2023,3,3.0,0
+207,E-commerce,Full Digital Marketing,251998.0,27-01-2023,4,3.0,1
+208,Education,Full Digital Marketing,148616.0,01-04-2023,4,2.0,0
+209,E-commerce,E-commerce Pro,272592.0,20-04-2023,6,3.0,0
+210,Real Estate,E-commerce Pro,,02-04-2023,2,3.0,0
+211,News & Media,Full Digital Marketing,240107.0,"Oct 29, 2023",1,3.0,0
+212,Real Estate,E-commerce Pro,147734.0,20-02-2023,3,3.0,0
+213,Restaurants & Food Delivery,Full Digital Marketing,367480.0,11-01-2023,2,3.0,0
+214,Hospitality,Full Digital Marketing,,11/11/2023,4,4.0,0
+215,News & Media,Full Digital Marketing,201659.0,12/17/2023,6,3.0,0
+216,News & Media,Basic Web Design,235679.0,"Mar 24, 2023",6,3.0,0
+217,E-commerce,E-commerce Pro,153768.0,05/02/2023,5,3.0,0
+218,E-commerce,Basic Web Design,181597.0,07/03/2023,5,4.0,0
+219,Transportation,E-commerce Pro,215389.0,11-07-2023,2,3.0,1
+220,Healthcare,Full Digital Marketing,,"Dec 28, 2023",2,3.0,0
+221,Travel,E-commerce Pro,207858.0,"May 28, 2023",3,,0
+222,Healthcare,E-commerce Pro,325303.0,05-01-2023,0,3.0,1
+223,Education,Basic Web Design,215351.0,04-06-2023,4,5.0,0
+224,NGOs & Nonprofits,Full Digital Marketing,283571.0,23-07-2023,4,,0
+225,Travel & Tourism,Basic Web Design,247446.0,"Jul 08, 2023",2,1.0,1
+226,Transportation,Basic Web Design,352924.0,"Jul 06, 2023",5,3.0,0
+227,E-commerce,Basic Web Design,215616.0,"Dec 03, 2023",6,,0
+228,Real Estate,Basic Web Design,149949.0,22-10-2023,1,5.0,0
+229,Education,E-commerce Pro,160292.0,02-04-2023,3,3.0,0
+230,E-comm,E-commerce Pro,215837.0,10-05-2023,4,2.0,0
+231,Restaurants & Food Delivery,Basic Web Design,167924.0,"Sep 01, 2023",1,,0
+232,Healthcare,Basic Web Design,300142.0,05/30/2023,4,2.0,0
+233,NGOs & Nonprofits,Basic Web Design,220890.0,06/06/2023,3,4.0,1
+234,Education,Basic Web Design,596926.0,03/03/2023,6,,0
+235,Transportation,Basic Web Design,141526.0,04/03/2023,6,4.0,0
+236,Hospitality,E-commerce Pro,279207.0,09/28/2023,0,4.0,1
+237,Healthcare,Basic Web Design,175195.0,04-11-2023,0,,1
+238,Hospitality,Basic Web Design,218763.0,14-10-2023,2,4.0,0
+239,E-commerce,Basic Web Design,273193.0,23-04-2023,2,4.0,0
+240,E-commerce,Basic Web Design,115215.0,19-02-2023,2,4.0,0
+241,Hospitality,Basic Web Design,282470.0,28-02-2023,8,4.0,0
+242,Hospitality,Basic Web Design,506082.0,24-05-2023,4,1.0,0
+243,Restaurants & Food Delivery,Full Digital Marketing,221845.0,07/08/2023,1,3.0,0
+244,Real Estate,Basic Web Design,284751.0,22-11-2023,4,3.0,0
+245,Education,E-commerce Pro,372190.0,11/25/2023,5,4.0,0
+246,Transportation,E-commerce Pro,245500.0,"Jan 01, 2023",2,4.0,1
+247,Education,Basic Web Design,212161.0,"Sep 16, 2023",6,3.0,1
+248,Healthcare,E-commerce Pro,117234.0,"Apr 20, 2023",0,3.0,1
+249,Travel & Tourism,Full Digital Marketing,325391.0,14-03-2023,1,3.0,0
+250,Healthcare,Full Digital Marketing,249903.0,"Jul 22, 2023",4,,0
+251,Education,Basic Web Design,182407.0,13-01-2023,5,3.0,0
+252,Transportation,Basic Web Design,271779.0,05/02/2023,3,,0
+253,Healthcare,Basic Web Design,211959.0,21-07-2023,7,,0
+254,Restaurants & Food Delivery,E-commerce Pro,216098.0,10-04-2023,3,4.0,0
+255,Restaurants & Food Delivery,E-commerce Pro,321463.0,"Aug 05, 2023",2,3.0,0
+256,News & Media,Basic Web Design,,"Jun 17, 2023",4,3.0,0
+257,Hospitality,Basic Web Design,375119.0,19-10-2023,3,5.0,0
+258,E-commerce,Full Digital Marketing,159412.0,"Mar 08, 2023",4,,0
+259,E-commerce,Basic Web Design,206177.0,21-01-2023,4,4.0,0
+260,Education,E-commerce Pro,509644.0,"Jul 13, 2023",4,3.0,0
+261,Restaurante,Full Digital Marketing,,04-04-2023,4,3.0,0
+262,Hospitality,Basic Web Design,269035.0,15-09-2023,4,1.0,0
+263,Travel & Tourism,Basic Web Design,187072.0,04-02-2023,4,4.0,1
+264,Restaurants & Food Delivery,Basic Web Design,216034.0,29-07-2023,5,1.0,1
+265,Transportation,Full Digital Marketing,,28-12-2023,4,1.0,0
+266,Restaurants & Food Delivery,Basic Web Design,263437.0,03-02-2023,4,4.0,0
+267,Travel & Tourism,Basic Web Design,251861.0,21-04-2023,5,5.0,0
+268,Restaurants & Food Delivery,Basic Web Design,257209.0,05-11-2023,4,4.0,0
+269,E-commerce,Basic Web Design,241206.0,"Jul 14, 2023",4,3.0,0
+270,E-commerce,E-commerce Pro,156960.0,05-03-2023,6,3.0,1
+271,E-commerce,Basic Web Design,217001.0,"Mar 19, 2023",5,3.0,0
+272,Restaurants & Food Delivery,E-commerce Pro,358096.0,10/07/2023,3,3.0,0
+273,E-commerce,E-commerce Pro,161058.0,11-11-2023,0,3.0,1
+274,Education,Full Digital Marketing,243310.0,05/12/2023,6,3.0,0
+275,Education,Basic Web Design,195150.0,22-06-2023,4,3.0,0
+276,Healthcare,Full Digital Marketing,270333.0,13-10-2023,4,5.0,1
+277,Travel & Tourism,E-commerce Pro,226934.0,"Mar 06, 2023",6,5.0,0
+278,Real Estate,Basic Web Design,436055.0,"Mar 17, 2023",0,2.0,1
+279,Transportation,Full Digital Marketing,310438.0,10/10/2023,2,3.0,0
+280,Hospitality,Full Digital Marketing,164276.0,10-03-2023,9,3.0,0
+281,E-commerce,Basic Web Design,328853.0,"Oct 09, 2023",4,,0
+282,Restaurants & Food Delivery,Full Digital Marketing,198255.0,01-07-2023,3,3.0,1
+283,Restaurants & Food Delivery,E-commerce Pro,212456.0,28-12-2023,3,2.0,0
+284,Restaurants & Food Delivery,E-commerce Pro,290185.0,13-01-2023,0,4.0,1
+285,Real Estate,Full Digital Marketing,218890.0,12/12/2023,2,3.0,0
+286,Healthcare,Basic Web Design,355378.0,24-03-2023,3,5.0,0
+287,E-commerce,Full Digital Marketing,198265.0,01/13/2023,0,1.0,1
+288,Travel & Tourism,Basic Web Design,209359.0,"Sep 22, 2023",5,2.0,1
+289,Real Estate,Full Digital Marketing,206635.0,"Jul 14, 2023",5,3.0,0
+290,E-commerce,E-commerce Pro,213302.0,"Nov 02, 2023",3,2.0,0
+291,Hospitality,Basic Web Design,381992.0,02/09/2023,3,3.0,0
+292,E-commerce,Basic Web Design,324005.0,30-01-2023,3,5.0,0
+293,Transportation,Basic Web Design,473032.0,27-07-2023,5,3.0,0
+294,E-commerce,Basic Web Design,574993.0,"Nov 18, 2023",3,3.0,0
+295,Hospitality,Basic Web Design,181260.0,29-05-2023,5,,0
+296,Transportation,Basic Web Design,266488.0,19-10-2023,1,,0
+297,NGOs & Nonprofits,Basic Web Design,172261.0,27-11-2023,6,,0
+298,Hospitality,Basic Web Design,198050.0,14-11-2023,0,3.0,0
+299,News & Media,Full Digital Marketing,208545.0,05-07-2023,4,,0
+300,Education,Full Digital Marketing,179590.0,12-09-2023,8,2.0,0
+301,News & Media,Full Digital Marketing,179922.0,07/11/2023,3,3.0,0
+302,E-commerce,Basic Web Design,247196.0,04-09-2023,0,4.0,1
+303,Real Estate,Full Digital Marketing,169835.0,07/26/2023,2,4.0,0
+304,Real Estate,E-commerce Pro,349124.0,07/11/2023,5,3.0,0
+305,Hospitality,Basic Web Design,,09-06-2023,4,3.0,0
+306,Healthcare,Basic Web Design,695083.0,"Aug 27, 2023",3,2.0,0
+307,Travel & Tourism,E-commerce Pro,222004.0,"Oct 02, 2023",4,2.0,0
+308,Education,Basic Web Design,266637.0,"Dec 02, 2023",5,2.0,0
+309,Restaurante,E-commerce Pro,165226.0,12-08-2023,5,4.0,0
+310,E-commerce,Full Digital Marketing,472394.0,06-02-2023,2,3.0,0
+311,Healthcare,Basic Web Design,384717.0,03-08-2023,2,4.0,1
+312,Healthcare,Basic Web Design,288473.0,"Apr 26, 2023",4,2.0,1
+313,Restaurants & Food Delivery,Full Digital Marketing,162276.0,01/10/2023,3,4.0,0
+314,Travel,E-commerce Pro,279895.0,"Jan 27, 2023",3,4.0,0
+315,Travel,Basic Web Design,175595.0,"Aug 04, 2023",5,2.0,0
+316,Travel & Tourism,Full Digital Marketing,433766.0,12/11/2023,3,1.0,1
+317,Travel & Tourism,Full Digital Marketing,345123.0,"Jul 04, 2023",3,1.0,0
+318,Education,E-commerce Pro,268832.0,12-06-2023,6,4.0,0
+319,Travel & Tourism,E-commerce Pro,110825.0,02/02/2023,4,3.0,1
+320,NGOs & Nonprofits,Basic Web Design,184285.0,04-09-2023,8,3.0,0
+321,Transportation,Basic Web Design,330762.0,21-01-2023,1,3.0,1
+322,Healthcare,E-commerce Pro,397498.0,"Nov 04, 2023",0,4.0,1
+323,Travel,Basic Web Design,383328.0,10/25/2023,4,3.0,0
+324,Real Estate,E-commerce Pro,148930.0,28-12-2023,5,3.0,0
+325,Hospitality,Full Digital Marketing,288942.0,14-04-2023,3,,0
+326,Education,Basic Web Design,,01-03-2023,4,,0
+327,Hospitality,E-commerce Pro,145513.0,20-04-2023,3,,0
+328,Real Estate,Basic Web Design,,19-10-2023,0,1.0,0
+329,Education,Full Digital Marketing,286153.0,"Mar 21, 2023",2,3.0,0
+330,Travel & Tourism,Basic Web Design,234022.0,11/20/2023,4,,0
+331,News & Media,E-commerce Pro,135969.0,26-02-2023,1,4.0,0
+332,Restaurants & Food Delivery,E-commerce Pro,231988.0,18-01-2023,5,4.0,0
+333,News & Media,Basic Web Design,231858.0,22-03-2023,0,3.0,1
+334,Transportation,E-commerce Pro,246869.0,03-10-2023,3,3.0,1
+335,E-commerce,Full Digital Marketing,213464.0,"Aug 08, 2023",0,3.0,1
+336,Education,E-commerce Pro,,"May 10, 2023",1,3.0,0
+337,E-commerce,Full Digital Marketing,256412.0,"Aug 28, 2023",4,3.0,0
+338,News & Media,Full Digital Marketing,303548.0,25-08-2023,4,,0
+339,E-commerce,Basic Web Design,,"Jul 22, 2023",5,3.0,0
+340,Transportation,E-commerce Pro,225271.0,07-07-2023,0,3.0,1
+341,E-comm,Basic Web Design,268542.0,07-02-2023,0,3.0,0
+342,NGOs & Nonprofits,Full Digital Marketing,132736.0,04/05/2023,2,2.0,0
+343,Hospitality,E-commerce Pro,307245.0,"Jul 12, 2023",5,4.0,0
+344,Education,Basic Web Design,259949.0,02/19/2023,2,4.0,0
+345,Hospitality,Basic Web Design,263637.0,06/23/2023,2,2.0,0
+346,Hospitality,Full Digital Marketing,363922.0,"Feb 12, 2023",6,4.0,0
+347,NGOs & Nonprofits,Basic Web Design,131262.0,10/15/2023,0,4.0,1
+348,Restaurants & Food Delivery,E-commerce Pro,130300.0,07-02-2023,2,3.0,0
+349,Education,Basic Web Design,286149.0,03-02-2023,3,2.0,1
+350,ecommerce,Full Digital Marketing,259353.0,21-08-2023,1,1.0,1
+351,Education,Basic Web Design,275957.0,22-03-2023,2,1.0,0
+352,Restaurants & Food Delivery,Basic Web Design,221171.0,09-05-2023,2,4.0,0
+353,Real Estate,Full Digital Marketing,328063.0,25-04-2023,5,,0
+354,Real Estate,Full Digital Marketing,360361.0,"Mar 21, 2023",3,1.0,0
+355,Healthcare,Basic Web Design,307993.0,"Oct 06, 2023",2,4.0,0
+356,Real Estate,E-commerce Pro,237316.0,"Sep 10, 2023",3,2.0,0
+357,News & Media,Full Digital Marketing,124336.0,29-03-2023,2,3.0,0
+358,Hospitality,Full Digital Marketing,340330.0,"Sep 08, 2023",3,,0
+359,Real Estate,Basic Web Design,398731.0,18-09-2023,2,3.0,0
+360,Education,E-commerce Pro,325798.0,16-07-2023,7,1.0,0
+361,Transportation,Full Digital Marketing,191102.0,31-07-2023,2,3.0,0
+362,E-commerce,Full Digital Marketing,329149.0,08-12-2023,3,,0
+363,E-commerce,Full Digital Marketing,351380.0,15-06-2023,3,3.0,0
+364,E-comm,E-commerce Pro,448661.0,05/21/2023,4,3.0,0
+365,Education,Basic Web Design,191338.0,"Jul 16, 2023",3,2.0,0
+366,Healthcare,Full Digital Marketing,240188.0,"Nov 02, 2023",6,3.0,0
+367,News & Media,Full Digital Marketing,337723.0,16-09-2023,4,3.0,0
+368,Education,Full Digital Marketing,265277.0,01/28/2023,4,4.0,0
+369,Travel & Tourism,Basic Web Design,175847.0,"Jun 17, 2023",9,4.0,0
+370,Transportation,Basic Web Design,300605.0,28-09-2023,5,,0
+371,News & Media,Full Digital Marketing,318370.0,"Mar 23, 2023",5,4.0,0
+372,Restaurants & Food Delivery,Basic Web Design,268129.0,27-12-2023,3,3.0,1
+373,Travel & Tourism,Full Digital Marketing,280770.0,22-10-2023,4,3.0,0
+374,Travel & Tourism,Basic Web Design,237492.0,06-11-2023,7,3.0,0
+375,Restaurants & Food Delivery,Full Digital Marketing,436191.0,"Jan 30, 2023",3,3.0,0
+376,Restaurante,Full Digital Marketing,189699.0,31-07-2023,3,5.0,0
+377,Transportation,Basic Web Design,211689.0,12-07-2023,4,4.0,0
+378,Healthcare,Basic Web Design,261002.0,17-08-2023,3,5.0,0
+379,Travel & Tourism,E-commerce Pro,353653.0,11/07/2023,4,3.0,0
+380,News & Media,E-commerce Pro,,09-05-2023,1,3.0,0
+381,Real Estate,Basic Web Design,164363.0,14-07-2023,4,3.0,0
+382,Transportation,E-commerce Pro,127418.0,06-09-2023,3,2.0,0
+383,Hospitality,Full Digital Marketing,262992.0,10/02/2023,2,3.0,0
+384,Healthcare,E-commerce Pro,175787.0,"Oct 09, 2023",6,3.0,0
+385,Travel & Tourism,Basic Web Design,227259.0,05/03/2023,2,2.0,0
+386,NGOs & Nonprofits,Basic Web Design,327721.0,31-12-2023,6,5.0,1
+387,News & Media,Basic Web Design,207710.0,04-01-2023,0,2.0,1
+388,NGOs & Nonprofits,Basic Web Design,281922.0,"Jun 29, 2023",4,3.0,0
+389,E-commerce,Basic Web Design,234139.0,11-08-2023,7,4.0,0
+390,Hospitality,E-commerce Pro,328955.0,01/23/2023,6,2.0,0
+391,Education,Basic Web Design,307040.0,06/14/2023,3,,0
+392,E-commerce,Full Digital Marketing,204079.0,06-08-2023,5,4.0,0
+393,Real Estate,Basic Web Design,245097.0,08/10/2023,0,2.0,1
+394,Education,Basic Web Design,374650.0,"Feb 13, 2023",2,4.0,0
+395,E-commerce,Full Digital Marketing,298379.0,12-04-2023,5,4.0,0
+396,Healthcare,Full Digital Marketing,159452.0,31-03-2023,3,4.0,0
+397,Hospitality,Basic Web Design,327061.0,22-08-2023,4,4.0,0
+398,Travel & Tourism,Basic Web Design,177873.0,05/01/2023,3,4.0,0
+399,Healthcare,Basic Web Design,426265.0,28-07-2023,6,,0
+400,Healthcare,E-commerce Pro,372083.0,24-09-2023,4,3.0,1
+401,Travel & Tourism,E-commerce Pro,287764.0,"Oct 19, 2023",2,4.0,0
+402,Transportation,Basic Web Design,274709.0,09-03-2023,4,5.0,1
+403,Hospitality,Basic Web Design,241657.0,26-11-2023,4,3.0,0
+404,E-commerce,E-commerce Pro,329694.0,"Mar 02, 2023",3,4.0,0
+405,NGOs & Nonprofits,Full Digital Marketing,228357.0,08-01-2023,0,3.0,0
+406,Transportation,E-commerce Pro,282345.0,17-01-2023,3,4.0,0
+407,Travel & Tourism,E-commerce Pro,352785.0,15-03-2023,0,5.0,1
+408,Hospitality,Basic Web Design,213588.0,15-11-2023,3,2.0,0
+409,E-commerce,Basic Web Design,209561.0,17-03-2023,8,3.0,0
+410,NGOs & Nonprofits,Basic Web Design,171169.0,"Sep 11, 2023",4,3.0,0
+411,Education,Full Digital Marketing,179131.0,06/02/2023,4,,0
+412,Education,Full Digital Marketing,137104.0,15-01-2023,6,3.0,0
+413,E-commerce,Full Digital Marketing,335668.0,06/12/2023,5,1.0,0
+414,Transportation,Full Digital Marketing,489704.0,"Jan 11, 2023",5,3.0,0
+415,E-commerce,Full Digital Marketing,428181.0,"Jun 23, 2023",3,3.0,0
+416,Restaurants & Food Delivery,Full Digital Marketing,147165.0,"Jul 23, 2023",2,3.0,0
+417,Restaurants & Food Delivery,Basic Web Design,335084.0,"Jul 10, 2023",2,,0
+418,News & Media,Basic Web Design,427699.0,04/14/2023,2,4.0,0
+419,Restaurants & Food Delivery,Basic Web Design,221583.0,07-10-2023,4,4.0,0
+420,Transportation,E-commerce Pro,269398.0,"Aug 06, 2023",0,4.0,1
+421,Education,Basic Web Design,128756.0,03-04-2023,4,4.0,0
+422,E-commerce,Full Digital Marketing,285442.0,08-06-2023,5,3.0,0
+423,E-commerce,E-commerce Pro,179188.0,"Feb 09, 2023",0,4.0,1
+424,E-commerce,E-commerce Pro,278817.0,04-12-2023,6,2.0,0
+425,Education,Basic Web Design,150545.0,02-10-2023,5,3.0,0
+426,Hospitality,Basic Web Design,314405.0,16-04-2023,5,3.0,0
+427,Restaurante,Basic Web Design,372137.0,04-09-2023,1,4.0,1
+428,Hospitality,Full Digital Marketing,197664.0,"Sep 05, 2023",2,4.0,0
+429,E-commerce,E-commerce Pro,174646.0,"Aug 11, 2023",3,,0
+430,Hospitality,Full Digital Marketing,122251.0,20-01-2023,4,3.0,0
+431,Transportation,Basic Web Design,236852.0,17-11-2023,3,3.0,0
+432,News & Media,Basic Web Design,212114.0,15-12-2023,4,4.0,0
+433,News & Media,Basic Web Design,151082.0,22-12-2023,3,4.0,0
+434,Hospitality,Full Digital Marketing,304673.0,"Dec 24, 2023",3,3.0,1
+435,E-commerce,Full Digital Marketing,222114.0,"Dec 06, 2023",0,3.0,0
+436,Restaurants & Food Delivery,Basic Web Design,178426.0,27-09-2023,5,3.0,0
+437,E-commerce,Full Digital Marketing,214130.0,21-01-2023,5,3.0,0
+438,Real Estate,Basic Web Design,378281.0,06/19/2023,5,4.0,0
+439,News & Media,Full Digital Marketing,321086.0,"Mar 31, 2023",6,,0
+440,Education,Basic Web Design,248433.0,22-03-2023,6,,0
+441,Hospitality,Basic Web Design,322908.0,31-10-2023,3,3.0,0
+442,Restaurante,Full Digital Marketing,173185.0,24-10-2023,5,1.0,0
+443,News & Media,Basic Web Design,262962.0,07/10/2023,0,,1
+444,Restaurante,Basic Web Design,273758.0,26-09-2023,3,3.0,0
+445,Restaurants & Food Delivery,E-commerce Pro,220575.0,17-02-2023,3,3.0,0
+446,News & Media,Basic Web Design,302806.0,03/23/2023,3,5.0,0
+447,NGOs & Nonprofits,Full Digital Marketing,197854.0,"Nov 11, 2023",0,3.0,0
+448,Education,Full Digital Marketing,310790.0,14-06-2023,7,3.0,0
+449,E-commerce,Full Digital Marketing,315397.0,19-07-2023,6,2.0,0
+450,Education,Basic Web Design,93660.0,18-06-2023,5,3.0,0
+451,E-commerce,E-commerce Pro,394370.0,"Mar 15, 2023",6,4.0,0
+452,Transportation,Basic Web Design,89480.0,29-10-2023,2,3.0,0
+453,News & Media,Basic Web Design,209571.0,10/04/2023,5,4.0,0
+454,Restaurants & Food Delivery,Basic Web Design,372245.0,09/07/2023,4,4.0,1
+455,E-commerce,Full Digital Marketing,232672.0,"May 09, 2023",5,2.0,0
+456,Restaurante,Full Digital Marketing,155635.0,"Aug 23, 2023",0,4.0,1
+457,NGOs & Nonprofits,Full Digital Marketing,177305.0,14-12-2023,5,5.0,0
+458,Healthcare,E-commerce Pro,372448.0,26-08-2023,4,3.0,1
+459,Hospitality,E-commerce Pro,132709.0,"Jun 30, 2023",3,1.0,0
+460,Education,E-commerce Pro,385997.0,09-04-2023,2,5.0,1
+461,Real Estate,E-commerce Pro,255034.0,10-07-2023,3,,1
+462,Restaurants & Food Delivery,E-commerce Pro,171287.0,16-05-2023,2,,0
+463,NGOs & Nonprofits,Basic Web Design,212001.0,12-08-2023,6,3.0,0
+464,Travel & Tourism,Basic Web Design,182118.0,17-01-2023,3,3.0,0
+465,Real Estate,Full Digital Marketing,352081.0,"Mar 11, 2023",4,,1
+466,News & Media,E-commerce Pro,335973.0,10/15/2023,0,3.0,1
+467,Education,Full Digital Marketing,142448.0,"May 19, 2023",5,1.0,0
+468,NGOs & Nonprofits,Basic Web Design,225749.0,06/08/2023,1,,0
+469,Restaurants & Food Delivery,E-commerce Pro,192206.0,18-07-2023,3,5.0,0
+470,Real Estate,Basic Web Design,408875.0,06/09/2023,7,4.0,0
+471,Healthcare,Basic Web Design,162089.0,"Oct 04, 2023",5,3.0,1
+472,Healthcare,Basic Web Design,455849.0,31-03-2023,6,1.0,0
+473,ecommerce,Basic Web Design,256988.0,10/04/2023,3,5.0,0
+474,E-commerce,Full Digital Marketing,173123.0,18-03-2023,2,5.0,0
+475,Restaurants & Food Delivery,Basic Web Design,205128.0,16-05-2023,4,3.0,0
+476,Travel & Tourism,E-commerce Pro,196392.0,03-08-2023,5,4.0,0
+477,Healthcare,E-commerce Pro,166428.0,20-11-2023,3,3.0,0
+478,Education,Basic Web Design,268774.0,26-03-2023,3,3.0,0
+479,Education,E-commerce Pro,169171.0,"Aug 03, 2023",6,,0
+480,Healthcare,Basic Web Design,121214.0,01/24/2023,0,2.0,1
+481,Healthcare,Full Digital Marketing,227647.0,28-01-2023,4,3.0,0
+482,Restaurante,Full Digital Marketing,138336.0,"Oct 08, 2023",3,4.0,0
+483,Real Estate,Full Digital Marketing,199822.0,20-09-2023,3,2.0,0
+484,Travel & Tourism,E-commerce Pro,189142.0,05/18/2023,6,3.0,0
+485,E-commerce,Basic Web Design,191666.0,16-08-2023,6,3.0,0
+486,Healthcare,Full Digital Marketing,523752.0,19-05-2023,9,,0
+487,Healthcare,Basic Web Design,265184.0,"Apr 12, 2023",5,2.0,0
+488,Restaurants & Food Delivery,Basic Web Design,283316.0,"Jun 07, 2023",4,3.0,0
+489,Real Estate,Basic Web Design,139622.0,"Apr 24, 2023",3,3.0,0
+490,Real Estate,Full Digital Marketing,206809.0,"Oct 25, 2023",2,4.0,0
+491,News & Media,E-commerce Pro,,"May 31, 2023",5,5.0,0
+492,Education,Full Digital Marketing,181653.0,28-04-2023,4,2.0,0
+493,Education,Full Digital Marketing,357274.0,15-07-2023,6,5.0,0
+494,Travel & Tourism,Basic Web Design,170671.0,04-10-2023,1,5.0,0
+495,Hospitality,Full Digital Marketing,235204.0,10-04-2023,4,4.0,0
+496,Real Estate,E-commerce Pro,211783.0,09-12-2023,9,,0
+497,Healthcare,E-commerce Pro,275392.0,19-06-2023,4,4.0,1
+498,Education,Basic Web Design,207786.0,30-08-2023,4,4.0,0
+499,Travel & Tourism,Full Digital Marketing,236481.0,"Dec 16, 2023",6,4.0,0
+500,Real Estate,Basic Web Design,239376.0,07-06-2023,6,1.0,0
